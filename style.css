@@ -1,4 +1,4 @@
-        body {
+ body {
             font-family: Arial, sans-serif;
             line-height: 1.6;
             margin: 0;
@@ -10,83 +10,12 @@
         header {
             background: linear-gradient(155deg, #1d214a, #4537c4);
             color: #ffffff;
-            text-align: center;
             padding: 2rem 1rem;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.2rem;
-        }
-
-        header p {
-            margin-top: 0.5rem;
-            font-size: 1.1rem;
-            color: #bdc3c7;
-        }
-
-        main {
-            max-width: 900px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        .intro {
-            background:linear-gradient(155deg, #cdced3, #ffffff);
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin-bottom: 2rem;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .container-colunas {
             display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-
-        .coluna {
-            flex: 1;
-            min-width: 300px;
-            background: linear-gradient(155deg, #cdced3, #ffffff);
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .beneficios {
-            border-top: 5px solid #27ae60;
-        }
-
-        .maleficios {
-            border-top: 5px solid #c0392b;
-        }
-
-        h2 {
-            margin-top: 0;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background: linear-gradient(155deg, #ffffff, #93918f);
-            color: #333;
-        }
-
-        header {
-            background: linear-gradient(155deg, #1d214a, #4537c4);
-            color: #ffffff;
-            text-align: center;
-            padding: 2rem 1rem;
+            align-items: center;
+            justify-content: center; 
+            gap: 3rem;             
+            text-align: left;
         }
 
         header h1 {
@@ -98,6 +27,12 @@
             margin-top: 0.5rem;
             font-size: 1.1rem;
             color: #bdc3c7;
+        }
+
+        header img {
+            width: 150px;             
+            height: auto;
+
         }
 
         main {
