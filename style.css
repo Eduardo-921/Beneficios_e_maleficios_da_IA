@@ -1,4 +1,4 @@
- body {
+        body {
             font-family: Arial, sans-serif;
             line-height: 1.6;
             margin: 0;
@@ -10,12 +10,8 @@
         header {
             background: linear-gradient(155deg, #1d214a, #4537c4);
             color: #ffffff;
+            text-align: center;
             padding: 2rem 1rem;
-            display: flex;
-            align-items: center;
-            justify-content: center; 
-            gap: 3rem;             
-            text-align: left;
         }
 
         header h1 {
@@ -27,12 +23,6 @@
             margin-top: 0.5rem;
             font-size: 1.1rem;
             color: #bdc3c7;
-        }
-
-        header img {
-            width: 150px;             
-            height: auto;
-
         }
 
         main {
